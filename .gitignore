@@ -1,0 +1,6 @@
+# Old heygenie.si site, kept locally for reference only
+_legacy-heygenie/
+# Local tooling
+.claude/
+.DS_Store
+.netlify/
