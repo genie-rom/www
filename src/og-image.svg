@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EEF1F8"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06070F"/>
+      <stop offset="1" stop-color="#0F0B22"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="0.55" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="b1"><stop offset="0" stop-color="#38BDF8" stop-opacity="0.95"/><stop offset="0.6" stop-color="#38BDF8" stop-opacity="0.55"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b2"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.9"/><stop offset="0.6" stop-color="#22D3EE" stop-opacity="0.5"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b3"><stop offset="0" stop-color="#818CF8" stop-opacity="0.9"/><stop offset="0.6" stop-color="#818CF8" stop-opacity="0.5"/><stop offset="1" stop-color="#818CF8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="core"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/><stop offset="0.4" stop-color="#E0E7FF" stop-opacity="0.5"/><stop offset="1" stop-color="#E0E7FF" stop-opacity="0"/></radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="shadow" x="-40%" y="-20%" width="180%" height="160%"><feDropShadow dx="0" dy="30" stdDeviation="30" flood-color="#00031B" flood-opacity="0.35"/></filter>
+    <clipPath id="screenClip"><rect x="802" y="82" width="276" height="600" rx="38"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- Brand -->
+  <g transform="translate(88 118) scale(0.17)">
+    <g transform="translate(-150 -330)">
+      <path fill="#EFB743" fill-rule="evenodd" d="M942 491 C 865 481, 790 499, 712 520 C 650 536, 575 541, 500 538 C 420 535, 350 515, 285 492 C 235 479, 182 481, 168 514 C 154 548, 188 584, 262 604 C 322 620, 385 627, 420 650 C 452 667, 474 673, 473 690 C 445 706, 405 720, 378 736 L 643 736 C 615 722, 575 707, 547 691 C 543 671, 566 659, 605 642 C 706 610, 790 548, 862 512 C 892 497, 918 492, 942 491 Z M 362 603 C 318 563, 290 523, 243 511 C 211 503, 191 517, 199 543 C 210 574, 280 594, 362 603 Z M 364 606 C 470 603, 565 584, 656 558 C 565 591, 470 613, 364 612 Z"/>
+      <path fill="#EFB743" d="M417 529 C 437 511, 462 503, 479 499 C 482 482, 488 466, 496 466 C 505 466, 510 482, 514 499 C 540 505, 572 514, 590 529 Z"/>
+      <path fill="#17C5CA" d="M945 340 C 949 393, 962 410, 1025 415 C 962 420, 949 437, 945 492 C 941 437, 928 420, 865 415 C 928 410, 941 393, 945 340 Z"/>
+    </g>
+  </g>
+
+  <text x="84" y="300" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="104" font-weight="300" letter-spacing="-3.5" fill="#00031B">Genie OS</text>
+  <text font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="400" fill="#4B5070">
+    <tspan x="88" y="370">An Android distribution</tspan>
+    <tspan x="88" y="415">run by an AI agent.</tspan>
+  </text>
+  <text x="88" y="540" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="24" fill="#0A7A7E" letter-spacing="1">genieos.si</text>
+
+  <!-- Phone -->
+  <g filter="url(#shadow)">
+    <rect x="792" y="72" width="296" height="620" rx="48" fill="#0E1230"/>
+  </g>
+  <rect x="792.5" y="72.5" width="295" height="619" rx="47.5" fill="none" stroke="#262B52"/>
+  <rect x="802" y="82" width="276" height="600" rx="38" fill="url(#screen)"/>
+
+  <g clip-path="url(#screenClip)">
+    <text x="830" y="116" font-family="-apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#F2F3F8">9:41</text>
+    <rect x="1008" y="106" width="10" height="8" rx="2" fill="#F2F3F8" opacity="0.75"/>
+    <rect x="1022" y="106" width="14" height="8" rx="2" fill="#F2F3F8" opacity="0.75"/>
+    <rect x="1040" y="106" width="20" height="8" rx="2" fill="#F2F3F8" opacity="0.75"/>
+
+    <circle cx="940" cy="350" r="190" fill="url(#halo)"/>
+    <circle cx="940" cy="350" r="122" fill="none" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="2"/>
+    <circle cx="940" cy="350" r="150" fill="none" stroke="#818CF8" stroke-opacity="0.16" stroke-width="1.5"/>
+    <g filter="url(#soft)" style="mix-blend-mode:screen">
+      <ellipse cx="932" cy="344" rx="92" ry="86" fill="url(#b1)" style="mix-blend-mode:screen"/>
+      <ellipse cx="950" cy="356" rx="84" ry="90" fill="url(#b2)" style="mix-blend-mode:screen"/>
+      <ellipse cx="938" cy="360" rx="80" ry="76" fill="url(#b3)" style="mix-blend-mode:screen"/>
+    </g>
+    <circle cx="940" cy="350" r="52" fill="url(#core)"/>
+  </g>
+</svg>

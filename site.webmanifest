@@ -1,9 +1,22 @@
 {
+  "id": "/",
   "name": "Genie OS",
-  "short_name": "Genie",
+  "short_name": "Genie OS",
+  "description": "An Android distribution run by an AI agent.",
+  "lang": "en",
+  "start_url": "/",
+  "scope": "/",
   "icons": [
-    { "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
   ],
   "theme_color": "#FFFFFF",
   "background_color": "#FFFFFF",

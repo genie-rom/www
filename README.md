@@ -12,10 +12,12 @@ Plain static site: HTML, CSS and a few ES modules. No build step, no framework, 
 | `site.js` | Sticky header, mobile menu, and the full-width feature slider |
 | `slides.js` | Canvas art for the feature slides (curiosity loop, voice and gestures, replies, prompt-injection guard) |
 | `orb.js` | The hero phone's listening screen: a canvas port of the OS's `GenieOrbView` |
-| `404.html` | Not-found page (Netlify serves it automatically) |
+| `404.html` | Not-found page (GitHub Pages serves it automatically) |
+| `docs/index.html` | `genieos.si/docs` redirects to the [knowledge base](https://github.com/genie-rom/knowledge-base) |
 | `assets/` | Logo, favicons, touch icons, OG image, boot animation |
 | `robots.txt`, `sitemap.xml`, `site.webmanifest` | SEO and install metadata |
-| `netlify.toml` | Netlify publish settings, security headers, www to apex redirect, `/docs` short link to the knowledge base |
+| `CNAME`, `.nojekyll` | GitHub Pages custom domain, and serve files as they are (no Jekyll) |
+| `src/` | Source of the social preview image (`og-image.svg`) and the script that renders it |
 
 ## Run it locally
 
@@ -43,10 +45,21 @@ Then open http://localhost:8765.
 - The Contribute section has no form: its button opens a chat on X.
 - A Content-Security-Policy meta tag allows only same-origin resources. Keep it that way, or update it
   if you add a third-party service.
-- `assets/og-image.png` is rendered from the logo with a small Swift script (AppKit). Regenerate it if the headline changes.
+- `assets/og-image.png` (1200×630) is rendered from `src/og-image.svg` with WebKit. Regenerate it if the
+  headline changes:
+
+  ```bash
+  printf '<!doctype html><html><head><style>html,body{margin:0;overflow:hidden}svg{display:block}</style></head><body>%s</body></html>' "$(cat src/og-image.svg)" > /tmp/og.html
+  swift src/render.swift /tmp/og.html assets/og-image.png 1200 630
+  ```
+
+- SEO: each page has a title, description, canonical URL, Open Graph and Twitter tags, and JSON-LD
+  (`WebSite`, `Organization` and `SoftwareApplication` on the home page, `BreadcrumbList` on Devices).
+  Add new pages to `sitemap.xml`.
 
 ## Deploy
 
-Hosted on Netlify from the private `genie-rom/www` repo, branch `main`. No build command; the publish
-directory is the repo root. Every push to `main` deploys. The custom domain is `genieos.si`, with
-`www.genieos.si` redirecting to it.
+Hosted on GitHub Pages from the public `genie-rom/www` repo, branch `main`, folder `/`. Every push to
+`main` deploys. The custom domain `genieos.si` is set in `CNAME`, with HTTPS enforced. `.nojekyll` makes Pages
+serve the files exactly as they are. GitHub Pages can't set response headers, so the security policy lives in
+each page's Content-Security-Policy meta tag.
