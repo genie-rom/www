@@ -526,7 +526,7 @@ h1, h2, h3, p { margin: 0; }
 .idea h3 { margin-top: 22px; font-size: 21px; font-weight: 600; letter-spacing: -0.01em; }
 .idea p { margin-top: 8px; font-size: 16px; color: var(--muted); }
 
-.contribute-cta { margin-top: 40px; display: flex; justify-content: center; }
+.contribute-cta { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
 
 /* ---------- Footer ---------- */
 

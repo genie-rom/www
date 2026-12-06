@@ -42,7 +42,7 @@ Then open http://localhost:8765.
   has keyboard focus, and the round button next to the dots pauses it.
   To add a slide, copy an `li.slide`, update its `aria-label` ("3 of 3: ..."), and add a matching dot
   (with its empty `<i></i>`).
-- The Contribute section has no form: its button opens a chat on X.
+- The Contribute section has no form: its buttons open a chat on X or the Discord server.
 - A Content-Security-Policy meta tag allows only same-origin resources. Keep it that way, or update it
   if you add a third-party service.
 - `assets/og-image.png` (1200×630) is rendered from `src/og-image.svg` with WebKit. Regenerate it if the
