@@ -22,3 +22,11 @@
   to = "https://genieos.si/:splat"
   status = 301
   force = true
+
+# Short link to the technical docs (the knowledge base on GitHub). Change the
+# target here if the docs move; every /docs link keeps working.
+[[redirects]]
+  from = "/docs"
+  to = "https://github.com/genie-rom/knowledge-base"
+  status = 302
+  force = true

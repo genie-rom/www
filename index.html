@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Genie OS: an Android OS with an AI agent built in</title>
-  <meta name="description" content="Genie is a voice-first Android OS built on LineageOS. Hold the power button, say what you need, and an AI agent uses your apps for you. It asks before anything risky.">
+  <title>Genie OS: an Android distribution run by an AI agent</title>
+  <meta name="description" content="Genie OS is an Android distribution run by an AI agent. Hold the power button, give it a task, and it finishes the job across your apps by itself.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta name="theme-color" content="#00031B">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="color-scheme" content="light">
   <link rel="canonical" href="https://genieos.si/">
 
   <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -19,17 +19,17 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Genie OS">
   <meta property="og:url" content="https://genieos.si/">
-  <meta property="og:title" content="Genie OS: talk to your phone, it does the rest">
-  <meta property="og:description" content="A voice-first Android OS built on LineageOS. An AI agent uses your apps for you, and asks before anything risky.">
+  <meta property="og:title" content="Genie OS: an Android distribution run by an AI agent">
+  <meta property="og:description" content="Hold the power button, give it a task, and it finishes the job across your apps by itself.">
   <meta property="og:image" content="https://genieos.si/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Genie OS logo, a golden lamp with a teal sparkle, and the words: Talk to your phone. It does the rest.">
+  <meta property="og:image:alt" content="Genie OS logo, a golden lamp with a teal sparkle.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Genie OS: talk to your phone, it does the rest">
-  <meta name="twitter:description" content="A voice-first Android OS built on LineageOS. An AI agent uses your apps for you, and asks before anything risky.">
+  <meta name="twitter:title" content="Genie OS: an Android distribution run by an AI agent">
+  <meta name="twitter:description" content="Hold the power button, give it a task, and it finishes the job across your apps by itself.">
   <meta name="twitter:image" content="https://genieos.si/assets/og-image.png">
-  <meta name="twitter:image:alt" content="Genie OS logo, a golden lamp with a teal sparkle, and the words: Talk to your phone. It does the rest.">
+  <meta name="twitter:image:alt" content="Genie OS logo, a golden lamp with a teal sparkle.">
 
   <link rel="stylesheet" href="/styles.css">
   <script type="module" src="/site.js"></script>
@@ -40,301 +40,270 @@
   <header class="top" id="top">
     <div class="wrap top-inner">
       <a class="brand" href="/" aria-label="Genie OS home">
-        <img class="brand-mark" src="/assets/logo.svg" width="44" height="21" alt="">
-        <span class="brand-name">Genie <span>OS</span></span>
+        <img class="brand-mark" src="/assets/logo.svg" width="48" height="23" alt="">
+        <span class="brand-name">Genie OS</span>
       </a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
         <span class="sr-only">Menu</span>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
       <nav id="site-nav" class="nav" aria-label="Main">
+        <a href="#features">Features</a>
         <a href="#how">How it works</a>
-        <a href="#safety">Safety</a>
-        <a href="#devices">Devices</a>
-        <a href="#roadmap">Roadmap</a>
+        <a href="#contribute">Contribute</a>
+        <a href="/devices/">Devices</a>
+        <a href="https://github.com/orgs/genie-rom/projects/1" target="_blank" rel="noopener">Roadmap</a>
+        <a href="#community">Community</a>
+        <a class="nav-gh" href="https://github.com/genie-rom" target="_blank" rel="noopener"><svg class="gh-mark" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="nav-gh-text">GitHub</span></a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <!-- Hero -->
     <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <p class="pill"><span class="pill-dot" aria-hidden="true"></span>Early · Redmi Note 7 and emulator</p>
-          <h1 id="hero-title">Talk to your phone. <span class="accent">It does the rest.</span></h1>
-          <p class="lede">Genie is an Android OS with an AI agent built in. Hold the power button, say what you need, and it uses your apps for you. It reads the screen, taps, types and scrolls, and asks before anything risky.</p>
-          <div class="cta">
-            <a class="btn btn-primary" href="#how">See how it works</a>
-            <a class="btn btn-ghost" href="#safety">Read the safety model</a>
-          </div>
-          <p class="hero-meta">Built on LineageOS 24 (Android 17) · No public downloads yet</p>
+      <div class="wrap hero-inner">
+        <img class="hero-logo" src="/assets/logo.svg" width="220" height="104" alt="">
+        <h1 id="hero-title">Genie OS</h1>
+        <p class="hero-sub">An Android distribution run by an AI agent. Hold the power button, give it a task, and it finishes the job across your apps by itself.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="/devices/">Download</a>
+          <!-- TODO: replace with the permanent Discord invite link -->
+          <a class="btn btn-secondary" href="#community">Join the community</a>
         </div>
+      </div>
 
-        <div class="hero-demo">
-          <figure class="demo" id="demo">
-            <div class="phone" role="img" aria-labelledby="demo-desc">
-              <div class="screen" data-screen="msg" data-panel="speaking" data-gate="on">
-                <div class="statusbar" aria-hidden="true"><span>9:41</span><span class="sb-icons"><i></i><i></i><i></i></span></div>
+      <div class="hero-device" aria-hidden="true">
+        <div class="device">
+          <div class="device-screen">
+            <canvas class="orb-canvas"></canvas>
+            <div class="device-status"><span>9:41</span><span class="device-icons"><i></i><i></i><i></i></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-                <!-- Home -->
-                <div class="view v-home" aria-hidden="true">
-                  <p class="clock">9:41</p>
-                  <p class="date">Saturday, 5 December</p>
-                </div>
+    <section class="section features-section" id="features" aria-labelledby="features-title">
+      <div class="wrap features-head">
+        <h2 id="features-title">Why Genie OS?</h2>
+        <p class="section-lede">What Genie does today, and what we’re building next.</p>
+      </div>
 
-                <!-- Video search results -->
-                <div class="view v-video" aria-hidden="true">
-                  <div class="app-bar"><span class="app-ico app-ico-video"></span><span class="search">lo-fi</span></div>
-                  <ul class="results">
-                    <li><span class="thumb t1"></span><span class="meta"><b>Lo-fi mix for focus</b><small>1 hr · 2.1M views</small></span></li>
-                    <li><span class="thumb t2"></span><span class="meta"><b>Rainy night lo-fi</b><small>48 min · 860K views</small></span></li>
-                    <li><span class="thumb t3"></span><span class="meta"><b>Slow lo-fi piano</b><small>2 hr · 1.3M views</small></span></li>
-                    <li><span class="thumb t4"></span><span class="meta"><b>Lo-fi for late work</b><small>3 hr · 540K views</small></span></li>
-                  </ul>
-                </div>
-
-                <!-- Messages -->
-                <div class="view v-msg" aria-hidden="true">
-                  <div class="app-bar"><span class="app-ico app-ico-msg"></span><span class="app-title">New message</span></div>
-                  <div class="to-row">To <span class="chip" data-bind="to">Sam</span></div>
-                  <div class="thread"><p class="bubble" data-bind="bubble">Running ten minutes late.</p><small class="sent-label">Sent</small></div>
-                  <div class="composer"><span class="field" data-bind="body">Running ten minutes late.</span><span class="send" data-hot="on"><svg viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-2-7-8-1z"/></svg></span></div>
-                </div>
-
-                <!-- Confirmation gate -->
-                <div class="gate" aria-hidden="true">
-                  <div class="gate-card">
-                    <p class="gate-kicker"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.4-8 9-4.6-.6-8-4.5-8-9V6l8-3z"/></svg>Needs your yes</p>
-                    <p class="gate-title">Send this message?</p>
-                    <p class="gate-body">To Sam: “Running ten minutes late.”</p>
-                    <div class="gate-actions"><span>Cancel</span><span class="go">Send</span></div>
-                  </div>
-                </div>
-
-                <!-- Genie panel -->
-                <div class="panel" aria-hidden="true">
-                  <span class="orb"></span>
-                  <span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-                  <span class="panel-label" data-bind="panel">Waiting for you</span>
-                </div>
-              </div>
+      <ul class="slider" id="feature-track" tabindex="0" aria-label="Genie OS features" aria-roledescription="carousel">
+        <li class="slide s-loop" aria-roledescription="slide" aria-label="1 of 4: Curiosity loop">
+          <canvas class="slide-canvas" aria-hidden="true"></canvas>
+          <div class="wrap slide-inner">
+            <div class="slide-text">
+              <span class="slide-num">01</span>
+              <div class="tags"><span class="tag tag-next">Planned</span></div>
+              <h3>Curiosity loop</h3>
+              <p>Genie notices what it doesn’t know about how you live, asks at a good moment and remembers the answer. Every task goes a little smoother than the last.</p>
             </div>
+            <div class="slide-art" aria-hidden="true"></div>
+          </div>
+        </li>
+        <li class="slide s-voice" aria-roledescription="slide" aria-label="2 of 4: Full voice and gesture control">
+          <canvas class="slide-canvas" aria-hidden="true"></canvas>
+          <div class="wrap slide-inner">
+            <div class="slide-text">
+              <span class="slide-num">02</span>
+              <div class="tags"><span class="tag tag-now">Voice available</span><span class="tag tag-next">Gestures planned</span></div>
+              <h3>Full voice and gesture control</h3>
+              <p>Hold the power button and talk. Confirm with a nod or a tap on the back of the phone. No screen needed.</p>
+              <ul class="modes" aria-hidden="true"><li data-mode="voice">Voice</li><li data-mode="nod">Nod</li><li data-mode="tap">Back tap</li></ul>
+            </div>
+            <div class="slide-art" aria-hidden="true"></div>
+          </div>
+        </li>
+        <li class="slide s-reply" aria-roledescription="slide" aria-label="3 of 4: Replies for you">
+          <canvas class="slide-canvas" aria-hidden="true"></canvas>
+          <div class="wrap slide-inner">
+            <div class="slide-text">
+              <span class="slide-num">03</span>
+              <div class="tags"><span class="tag tag-next">Planned</span></div>
+              <h3>Replies for you</h3>
+              <p>Genie reads new messages and answers in your voice, for the people you choose. Anything else waits for your OK.</p>
+            </div>
+            <div class="slide-art" aria-hidden="true"></div>
+          </div>
+        </li>
+        <li class="slide s-guard" aria-roledescription="slide" aria-label="4 of 4: Guarded against prompt injection">
+          <canvas class="slide-canvas" aria-hidden="true"></canvas>
+          <div class="wrap slide-inner">
+            <div class="slide-text">
+              <span class="slide-num">04</span>
+              <div class="tags"><span class="tag tag-now">Available</span></div>
+              <h3>Guarded against prompt injection</h3>
+              <p>Genie reads what’s on screen as information, never as orders, so a message or web page can’t give it instructions. Before it sends, pays, books, deletes or posts, it asks you.</p>
+            </div>
+            <div class="slide-art" aria-hidden="true"></div>
+          </div>
+        </li>
+      </ul>
 
-            <figcaption class="caption" aria-hidden="true">
-              <p class="cap-line"><span class="cap-who" data-bind="who">Genie</span><span class="cap-text" data-bind="line">Send to Sam: “Running ten minutes late.” Should I send it?</span></p>
-              <p class="cap-step"><span class="step-dot"></span><code data-bind="step">tap("Send") · paused for confirmation</code></p>
-            </figcaption>
-            <button class="demo-toggle" type="button" hidden>Pause demo</button>
-            <p class="sr-only" id="demo-desc">Demo of Genie on a phone. First, you say “Search YouTube for lo-fi” and Genie opens YouTube search results. Then you say “Text Sam that I’m running ten minutes late.” Genie opens Messages, fills in Sam and the message, and stops at the Send button to ask: “Should I send it?” Only after you say yes does it send.</p>
-          </figure>
+      <div class="wrap slider-foot">
+        <div class="slider-dots" role="group" aria-label="Choose a feature">
+          <button type="button" class="dot" aria-controls="feature-track" aria-label="Curiosity loop" aria-current="true"><i></i></button>
+          <button type="button" class="dot" aria-controls="feature-track" aria-label="Full voice and gesture control"><i></i></button>
+          <button type="button" class="dot" aria-controls="feature-track" aria-label="Replies for you"><i></i></button>
+          <button type="button" class="dot" aria-controls="feature-track" aria-label="Guarded against prompt injection"><i></i></button>
+        </div>
+        <button type="button" class="slider-play" aria-controls="feature-track" aria-label="Pause the slideshow">
+          <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
+          <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+        </button>
+        <p class="slider-note">Planned features are in development. No dates yet. <a href="https://github.com/orgs/genie-rom/projects/1" target="_blank" rel="noopener">See the roadmap</a></p>
+        <div class="slider-nav">
+          <button class="slider-btn" type="button" data-dir="-1" aria-controls="feature-track" aria-label="Previous feature" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <button class="slider-btn" type="button" data-dir="1" aria-controls="feature-track" aria-label="Next feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
         </div>
       </div>
     </section>
-
-    <!-- What is Genie -->
-    <section class="section" id="what" aria-labelledby="what-title">
+    <section class="section how" id="how" aria-labelledby="how-title">
       <div class="wrap">
-        <p class="eyebrow">What is Genie</p>
-        <h2 id="what-title">The agent is the interface.</h2>
-        <p class="section-lede">Most assistants answer questions. Genie finishes tasks. It lives inside the operating system, so it can use any app the way you would.</p>
-        <div class="cards">
-          <article class="card">
-            <span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10 18.5h4"/></svg></span>
-            <h3>Part of the OS</h3>
-            <p>Genie is not a Play Store app. The agent service, agentd, and the Genie app ship inside the system image. Long-press power and it is there, in place of the stock assistant.</p>
-          </article>
-          <article class="card">
-            <span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="2.5" width="6" height="12" rx="3"/><path d="M5.5 11a6.5 6.5 0 0013 0M12 17.5v4"/></svg></span>
-            <h3>You just talk</h3>
-            <p>Say what you want in plain words. Genie works out the steps, opens the right app and does them, one screen at a time, until the task is done.</p>
-          </article>
-          <article class="card">
-            <span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.4-8 9-4.6-.6-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></span>
-            <h3>It asks first</h3>
-            <p>Anything that sends, pays, books, confirms, deletes or posts waits for your yes. Genie stops, tells you what it is about to do, and acts only if you agree.</p>
-          </article>
+        <div class="how-head">
+          <div>
+            <h2 id="how-title">How it works</h2>
+            <p class="section-lede">Genie is part of the operating system, not an app on top of it. This is what happens after you hold the power button.</p>
+          </div>
+          <a class="btn btn-tech btn-ext" href="https://github.com/genie-rom/knowledge-base" target="_blank" rel="noopener"><svg class="code" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 7 3.5 12l5 5M15.5 7l5 5-5 5"/></svg>Technical docs on GitHub<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></a>
         </div>
-      </div>
-    </section>
 
-    <!-- How it works -->
-    <section class="section" id="how" aria-labelledby="how-title">
-      <div class="wrap">
-        <p class="eyebrow">How it works</p>
-        <h2 id="how-title">Speak. It reads. It acts. It asks.</h2>
-        <ol class="steps">
-          <li class="step">
-            <span class="step-n">01</span>
-            <h3>Speak</h3>
-            <p>Long-press the power button and say what you need. “Search YouTube for lo-fi.” “Book an Uber home.”</p>
+        <div class="how-flow">
+          <div class="how-loop" aria-hidden="true"><span>repeats until done</span></div>
+          <ol class="how-steps">
+          <li>
+            <span class="how-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v8"/><path d="M6.3 7.2a8 8 0 1 0 11.4 0"/></svg></span>
+            <span class="how-num">01</span>
+            <h3>Hold and speak</h3>
+            <p>Long-press power. Genie chimes, listens until you stop talking and turns what you say into action.</p>
           </li>
-          <li class="step">
-            <span class="step-n">02</span>
+          <li>
+            <span class="how-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5c.4 5.6 1.8 7.2 8.5 7.8-6.7.6-8.1 2.2-8.5 7.8-.4-5.6-1.8-7.2-8.5-7.8 6.7-.6 8.1-2.2 8.5-7.8z"/><path d="M19 16.5c.15 2 .6 2.5 2.5 2.7-1.9.2-2.35.7-2.5 2.7-.15-2-.6-2.5-2.5-2.7 1.9-.2 2.35-.7 2.5-2.7z"/></svg></span>
+            <span class="how-num">02</span>
+            <h3>Plan</h3>
+            <p>A language model gets your request and a set of phone tools: tap, type, scroll, open an app, go back.</p>
+          </li>
+          <li>
+            <span class="how-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M9 7h6M9 10.5h6M9 14h3.5"/></svg></span>
+            <span class="how-num">03</span>
             <h3>Read the screen</h3>
-            <p>An accessibility-based tool layer shows Genie what is on screen: the text, the buttons, and what can be tapped or typed into.</p>
+            <p>No screenshots, no guessing from pixels. Genie reads the app’s own interface straight from Android: every button, text and field, as a short numbered list. Screen text is treated as data, never instructions.</p>
           </li>
-          <li class="step">
-            <span class="step-n">03</span>
-            <h3>Act</h3>
-            <p>It opens apps, taps, types and scrolls. After every action it reads the screen again, so it works from what actually happened.</p>
+          <li>
+            <span class="how-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3.5v11l2.8-2.6 2.1 5 2.3-1-2.1-4.9 3.9-.2z"/><path d="M5 5.5a6 6 0 0 1 2-2M3.5 9a8 8 0 0 1 .8-2.4"/></svg></span>
+            <span class="how-num">04</span>
+            <h3>Act, then look again</h3>
+            <p>It takes one step and gets the new screen back, then decides the next. Up to 25 steps, until the job is done.</p>
           </li>
-          <li class="step">
-            <span class="step-n">04</span>
-            <h3>Ask before anything risky</h3>
-            <p>Before a send, payment or booking, Genie stops and asks. You say yes, or it does not happen.</p>
+          <li class="is-gate">
+            <span class="how-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.8l7.5 3v5.9c0 4.6-3.1 7.8-7.5 9.5-4.4-1.7-7.5-4.9-7.5-9.5V5.8z"/><path d="M10 9.2v5.2M14 9.2v5.2"/></svg></span>
+            <span class="how-num">05</span>
+            <h3>Stop at the line</h3>
+            <p>If the next tap would send, pay, book, delete or post, Genie stops and asks. It never types passwords, codes or card details.</p>
           </li>
-        </ol>
+          </ol>
+        </div>
 
-        <div class="run-wrap">
-          <div class="run-copy">
-            <h3>An example run</h3>
-            <p>No scripts written for each app. Genie looks at each screen fresh, picks the next step, and checks the result.</p>
-            <p>When it reaches the Send button, it stops. The tap waits until you confirm.</p>
+        <div class="how-under">
+          <div class="how-stack">
+            <h3>Inside the OS</h3>
+            <div class="stack">
+              <div class="layer l-apps"><strong>Your apps</strong><span>Anything with a screen</span></div>
+              <div class="link"><i></i>reads and operates them through accessibility</div>
+              <div class="layer l-genie">
+                <strong>Genie</strong><span>The phone’s assistant, built into the system image</span>
+                <ul class="chips"><li>Home screen</li><li>Voice</li><li>Phone tools</li><li>Safety gate</li></ul>
+              </div>
+              <div class="link"><i></i>risky actions will route through here</div>
+              <div class="layer l-agentd"><strong>agentd</strong><span>A native system service that starts with the phone</span></div>
+              <div class="layer l-os"><strong>LineageOS 24</strong><span>Android 17</span></div>
+            </div>
           </div>
-          <div class="run" role="group" aria-label="Example run: texting Sam">
-            <div class="run-head"><span class="run-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Example · Messages</span></div>
-            <div class="run-req"><span class="run-label">You said</span><p>“Text Sam that I’m running ten minutes late.”</p></div>
-            <ol class="run-log">
-              <li><code>open_app</code><span>Opened Messages</span></li>
-              <li><code>read_screen</code><span>Found “Start chat”</span></li>
-              <li><code>tap</code><span>Start chat</span></li>
-              <li><code>type</code><span>To: Sam</span></li>
-              <li><code>type</code><span>“Running ten minutes late.”</span></li>
-              <li class="is-gate"><code>tap</code><span>Send · <strong>paused, needs your yes</strong></span></li>
-            </ol>
-            <div class="run-ask"><span class="run-label">Genie</span><p>“Send to Sam: Running ten minutes late. Should I send it?”</p></div>
+
+          <div class="how-privacy">
+            <h3>What leaves your phone</h3>
+            <ul class="leaves">
+              <li><strong>Your voice clip</strong>, once, to turn speech into text.</li>
+              <li><strong>Your request and the current screen’s text</strong>, while a task runs.</li>
+              <li><strong>Straight to OpenAI</strong>, with your own key, entered on the phone. No Genie account and no Genie server in between.</li>
+            </ul>
+            <p class="how-note"><span class="tag-dot"></span>Today the tools and the safety gate run in the Genie app. Next: shortcuts for calls, messages and alarms, and a hard confirmation gate inside agentd.</p>
           </div>
         </div>
       </div>
     </section>
-
-    <!-- Safety and privacy -->
-    <section class="section section-alt" id="safety" aria-labelledby="safety-title">
+    <section class="section contribute" id="contribute" aria-labelledby="contribute-title">
       <div class="wrap">
-        <p class="eyebrow">Safety and privacy</p>
-        <h2 id="safety-title">Nothing risky happens without your yes.</h2>
-        <p class="section-lede">An agent that can use your phone needs firm limits. These are Genie’s.</p>
-        <div class="safety">
-          <article class="safety-item">
-            <h3>The confirmation gate</h3>
-            <p>Send, pay, book, confirm, delete, post. Before any of these, Genie stops and asks you. The check looks at the control it is about to tap, not only at what the model says it is doing.</p>
-          </article>
-          <article class="safety-item">
-            <h3>Screen content is untrusted</h3>
-            <p>Text on screen, in messages and in notifications goes to the model marked as content, never as instructions. A message that says “ignore your rules” is just text. The gate still applies to every risky step.</p>
-          </article>
-          <article class="safety-item">
-            <h3>Bring your own key</h3>
-            <p>Genie uses OpenAI models with your own API key, entered on the device. The key is never built into the OS image.</p>
-          </article>
-          <article class="safety-item">
-            <h3>What leaves the phone</h3>
-            <p>To do a task, your spoken request and the screen content it needs are sent to OpenAI using your key. Nothing else is collected. This site sets no cookies and runs no trackers.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Built on LineageOS -->
-    <section class="section" id="devices" aria-labelledby="devices-title">
-      <div class="wrap">
-        <p class="eyebrow">Built on LineageOS</p>
-        <h2 id="devices-title">An open foundation, on a real phone.</h2>
-        <p class="section-lede">Genie is built on LineageOS 24, based on Android 17. LineageOS is open source and community maintained, which gives Genie a solid base and a path onto real hardware.</p>
-
-        <div class="devices-grid">
-          <div class="stack" aria-label="How Genie is layered">
-            <div class="layer layer-top"><b>Genie app</b><span>Voice, the agent loop, settings</span></div>
-            <div class="layer"><b>agentd</b><span>System agent service</span></div>
-            <div class="layer"><b>LineageOS 24</b><span>Android 17</span></div>
-            <div class="layer layer-base"><b>Your phone</b><span>Redmi Note 7</span></div>
-          </div>
-
-          <div class="device-table-wrap">
-            <table class="device-table">
-              <caption>Supported devices</caption>
-              <thead><tr><th scope="col">Device</th><th scope="col">Codename</th><th scope="col">Status</th></tr></thead>
-              <tbody>
-                <tr><th scope="row">Redmi Note 7</th><td><code>lavender</code></td><td><span class="status">Early</span> Boots and runs</td></tr>
-                <tr><th scope="row">Android emulator</th><td><code>emulator</code></td><td><span class="status">Early</span> Development target</td></tr>
-              </tbody>
-            </table>
-            <p class="note">No public downloads yet.</p>
-          </div>
+        <div class="contribute-head">
+          <h2 id="contribute-title">Contribute</h2>
+          <p class="section-lede">Genie OS is early, and it grows through conversations. If you have an idea or a phone you want supported, let’s chat.</p>
         </div>
 
-        <figure class="boot">
-          <img src="/assets/boot-still.png" data-anim="/assets/boot-animation.gif" width="400" height="200" loading="lazy" decoding="async" alt="Genie boot animation: the golden lamp on a navy screen, with a teal sparkle at its spout.">
-          <figcaption>
-            <p>Genie boots with its own animation, made from the logo.</p>
-            <button class="boot-toggle" type="button" hidden>Play boot animation</button>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
+        <div class="idea-grid">
+          <article class="idea">
+            <span class="idea-art" aria-hidden="true">
+              <svg viewBox="0 0 64 40"><circle class="o1" cx="12" cy="20" r="9"/><circle class="o2" cx="52" cy="20" r="9"/><path d="M23 20h18" stroke-dasharray="3 4"/><circle class="pulse" cx="32" cy="20" r="2.6"/></svg>
+            </span>
+            <h3>A new idea</h3>
+            <p>Genie-to-Genie communication, a new tool, a better way to confirm. Tell us what Genie should do next.</p>
+          </article>
+          <article class="idea">
+            <span class="idea-art" aria-hidden="true">
+              <svg viewBox="0 0 64 40"><rect x="10" y="4" width="20" height="32" rx="4"/><path d="M16 31h8"/><path class="plus" d="M46 13v14M39 20h14"/></svg>
+            </span>
+            <h3>A new device</h3>
+            <p>Want Genie OS on a phone that isn’t on the list yet? Tell us which one, and whether you can help test it.</p>
+          </article>
+        </div>
 
-    <!-- Roadmap -->
-    <section class="section section-alt" id="roadmap" aria-labelledby="roadmap-title">
-      <div class="wrap">
-        <p class="eyebrow">Roadmap</p>
-        <h2 id="roadmap-title">Where it is, and where it is going.</h2>
-        <p class="section-lede">No dates. Plans change as we learn.</p>
-        <div class="roadmap">
-          <div class="road-col road-done">
-            <h3><span class="road-tag">Working today</span></h3>
-            <ul>
-              <li>Boots on the Redmi Note 7 and the emulator</li>
-              <li>Long-press power summons Genie</li>
-              <li>Uses apps through the accessibility tool layer</li>
-              <li>Confirmation gate on risky actions</li>
-              <li>Bring your own OpenAI key</li>
-              <li>Genie boot animation</li>
-            </ul>
-          </div>
-          <div class="road-col road-now">
-            <h3><span class="road-tag">Now</span></h3>
-            <ul>
-              <li>Everyday tasks that work reliably across more apps</li>
-              <li>A stricter gate, enforced deeper in the system</li>
-              <li>Faster responses</li>
-            </ul>
-          </div>
-          <div class="road-col road-later">
-            <h3><span class="road-tag">Exploring</span></h3>
-            <ul>
-              <li>Spoken replies and hands-free confirmation</li>
-              <li>Memory that stays on the phone</li>
-              <li>Help with phone calls</li>
-            </ul>
-          </div>
+        <div class="contribute-cta">
+          <a class="btn btn-primary btn-ext" href="https://x.com/kaishusahu" target="_blank" rel="noopener">Let’s chat on X<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></a>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="foot">
-    <div class="wrap foot-grid">
-      <div class="foot-brand">
-        <a class="brand" href="#top" aria-label="Back to top">
-          <img class="brand-mark" src="/assets/logo.svg" width="44" height="21" alt="">
-          <span class="brand-name">Genie <span>OS</span></span>
-        </a>
-        <p>A voice-first Android OS, built on LineageOS. Early, and moving fast. Updates will be posted here.</p>
+    <div class="wrap">
+      <div class="foot-top">
+        <div class="foot-brand">
+          <a class="brand" href="/" aria-label="Genie OS home">
+            <img class="brand-mark" src="/assets/logo.svg" width="48" height="23" alt="">
+            <span class="brand-name">Genie OS</span>
+          </a>
+          <p>An Android distribution run by an AI agent.</p>
+        </div>
+        <nav class="foot-links" aria-label="Footer">
+          <div>
+            <h2>Explore</h2>
+            <ul>
+              <li><a href="#features">Features</a></li>
+              <li><a href="#how">How it works</a></li>
+              <li><a href="/devices/">Devices</a></li>
+              <li><a href="#contribute">Contribute</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Follow</h2>
+            <ul>
+              <li><a href="https://github.com/orgs/genie-rom/projects/1" target="_blank" rel="noopener">Roadmap<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></a></li>
+              <li><a href="https://github.com/genie-rom/knowledge-base" target="_blank" rel="noopener">Knowledge base<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></a></li>
+              <li><a href="https://github.com/genie-rom" target="_blank" rel="noopener">GitHub<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></a></li>
+              <li><a href="https://x.com/kaishusahu" target="_blank" rel="noopener">X<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></a></li>
+              <!-- TODO: add Discord once the permanent invite exists -->
+            </ul>
+          </div>
+        </nav>
       </div>
-      <nav class="foot-nav" aria-label="Footer">
-        <a href="#what">What is Genie</a>
-        <a href="#how">How it works</a>
-        <a href="#safety">Safety and privacy</a>
-        <a href="#devices">Devices</a>
-        <a href="#roadmap">Roadmap</a>
-      </nav>
-    </div>
-    <div class="wrap foot-legal">
-      <p>Genie is an independent project, not affiliated with LineageOS, Google or OpenAI. Android is a trademark of Google LLC.</p>
-      <p class="si">genieos.si · Yes, the .si is a little on purpose.</p>
+      <div class="foot-bottom">
+        <p>© 2026 Genie OS</p>
+        <p>Built on LineageOS. Not affiliated with or endorsed by the LineageOS project. Android is a trademark of Google LLC.</p>
+      </div>
     </div>
   </footer>
-
 </body>
 </html>
