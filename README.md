@@ -63,3 +63,7 @@ Hosted on GitHub Pages from the public `genie-rom/www` repo, branch `main`, fold
 `main` deploys. The custom domain `genieos.si` is set in `CNAME`, with HTTPS enforced. `.nojekyll` makes Pages
 serve the files exactly as they are. GitHub Pages can't set response headers, so the security policy lives in
 each page's Content-Security-Policy meta tag.
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE).
