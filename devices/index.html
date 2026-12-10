@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Supported devices · Genie OS</title>
-  <meta name="description" content="Phones that run Genie OS, the Android distribution run by an AI agent: the Xiaomi Redmi Note 7 today, and how developers can bring it to a new device.">
+  <meta name="description" content="Download Genie OS, the Android distribution run by an AI agent: for the Xiaomi Redmi Note 7, or for the Android emulator on any computer. And how developers can bring it to a new device.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -24,7 +24,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://genieos.si/devices/">
   <meta property="og:title" content="Supported devices · Genie OS">
-  <meta property="og:description" content="Phones that run Genie OS, the Android distribution run by an AI agent: the Xiaomi Redmi Note 7 today, and how developers can bring it to a new device.">
+  <meta property="og:description" content="Download Genie OS, the Android distribution run by an AI agent: for the Xiaomi Redmi Note 7, or for the Android emulator on any computer. And how developers can bring it to a new device.">
   <meta property="og:image" content="https://genieos.si/assets/og-image.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -32,7 +32,7 @@
   <meta property="og:image:alt" content="Genie OS: an Android distribution run by an AI agent. A phone shows Genie's glowing listening orb.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Supported devices · Genie OS">
-  <meta name="twitter:description" content="Phones that run Genie OS, the Android distribution run by an AI agent: the Xiaomi Redmi Note 7 today, and how developers can bring it to a new device.">
+  <meta name="twitter:description" content="Download Genie OS, the Android distribution run by an AI agent: for the Xiaomi Redmi Note 7, or for the Android emulator on any computer. And how developers can bring it to a new device.">
   <meta name="twitter:image" content="https://genieos.si/assets/og-image.png">
   <meta name="twitter:image:alt" content="Genie OS: an Android distribution run by an AI agent. A phone shows Genie's glowing listening orb.">
 
@@ -87,7 +87,7 @@
     <section class="page-head" aria-labelledby="page-title">
       <div class="wrap">
         <h1 id="page-title">Devices</h1>
-        <p class="section-lede">Genie OS runs on one phone today. More will follow as developers join to maintain them.</p>
+        <p class="section-lede">Genie OS runs on one phone today, and in the Android emulator on any computer, so you can try it without flashing a phone. More phones will follow as developers join to maintain them.</p>
       </div>
     </section>
 
@@ -107,9 +107,38 @@
               <div><dt>Released</dt><dd>2019</dd></div>
               <div><dt>Chip</dt><dd>Snapdragon 660</dd></div>
               <div><dt>Status</dt><dd>Boots Genie OS, in testing</dd></div>
-              <div><dt>Builds</dt><dd>Not public yet</dd></div>
+              <div><dt>Latest build</dt><dd><time datetime="2026-12-10">10 Dec 2026</time></dd></div>
             </dl>
-            <p class="device-note">Builds will be posted here when they’re ready.</p>
+            <div class="device-actions">
+              <a class="btn btn-primary btn-ext" href="https://github.com/genie-rom/android_devices/releases/tag/lavender-20261210" target="_blank" rel="noopener">Download<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></a>
+              <a class="btn btn-secondary btn-ext" href="https://github.com/genie-rom/android_devices/tree/genie-24.0/xiaomi/lavender" target="_blank" rel="noopener">Install guide<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></a>
+            </div>
+            <p class="device-note">Includes Google apps. Installing wipes the phone and needs an unlocked bootloader. Setup asks for your own OpenAI API key.</p>
+          </div>
+        </article>
+
+        <article class="device-card" aria-labelledby="emulator-title">
+          <div class="mini-phone">
+            <div class="mini-screen">
+              <img src="/assets/boot-animation.gif" width="400" height="200" alt="The Genie OS boot animation: a golden lamp with a teal sparkle." loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="device-info">
+            <p class="device-brand">Android Studio</p>
+            <h2 id="emulator-title">Android emulator</h2>
+            <p class="device-tags"><code class="codename">x86_64</code><code class="codename">arm64</code><span class="tag tag-test">In testing</span></p>
+            <dl class="device-specs">
+              <div><dt>x86_64 image</dt><dd>Intel and AMD computers, no Google apps</dd></div>
+              <div><dt>arm64 image</dt><dd>Apple Silicon Macs, with Google apps</dd></div>
+              <div><dt>Status</dt><dd>x86_64 tested, arm64 untested</dd></div>
+              <div><dt>Latest build</dt><dd><time datetime="2026-12-10">10 Dec 2026</time></dd></div>
+            </dl>
+            <div class="device-actions">
+              <a class="btn btn-primary" href="https://github.com/genie-rom/android_devices/releases/download/emulator-20261210/genie-24.0-20261210-emulator-x86_64.zip">Download x86_64 (1.1 GB)</a>
+              <a class="btn btn-primary" href="https://github.com/genie-rom/android_devices/releases/download/emulator-20261210/genie-24.0-20261210-emulator-arm64.zip">Download arm64 (1.4 GB)</a>
+              <a class="btn btn-secondary btn-ext" href="https://github.com/genie-rom/android_devices/tree/genie-24.0/emulator" target="_blank" rel="noopener">Install guide<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></a>
+            </div>
+            <p class="device-note">Pick the image for your computer’s chip: the emulator runs only its own architecture. Setup asks for your own OpenAI API key.</p>
           </div>
         </article>
       </div>

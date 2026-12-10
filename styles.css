@@ -601,6 +601,8 @@ h1, h2, h3, p { margin: 0; }
 .device-specs dd { margin: 4px 0 0; font-size: 16px; font-weight: 500; }
 .device-note { margin-top: 24px; font-size: 15px; color: var(--muted); }
 .device-note a { color: var(--text); font-weight: 500; text-underline-offset: 3px; }
+.device-card + .device-card { margin-top: 32px; }
+.device-actions { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
 
 .maintain { background: var(--surface); }
 .maintain-inner { display: grid; grid-template-columns: 5fr 7fr; gap: 64px; align-items: start; }
@@ -684,6 +686,7 @@ h1, h2, h3, p { margin: 0; }
   .device-card { grid-template-columns: 1fr; gap: 32px; padding: 32px 22px; justify-items: center; border-radius: 26px; }
   .device-info { width: 100%; }
   .device-specs { grid-template-columns: 1fr; }
+  .device-actions .btn { width: 100%; }
   .mini-phone { width: 156px; height: 322px; border-radius: 28px; padding: 7px; }
   .mini-screen { border-radius: 22px; }
   .maintain-list li { grid-template-columns: 32px 1fr; padding: 22px; }

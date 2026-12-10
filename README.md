@@ -7,7 +7,7 @@ Plain static site: HTML, CSS and a few ES modules. No build step, no framework, 
 | File | What it does |
 | --- | --- |
 | `index.html` | Home page content and meta tags |
-| `devices/index.html` | Devices page: supported phones and how to maintain a new one. Header and footer are copies of the home page's, so change both |
+| `devices/index.html` | Devices page: supported devices with their download links (GitHub releases of genie-rom/android_devices), and how to maintain a new one. Header and footer are copies of the home page's, so change both |
 | `styles.css` | Palette, layout, responsive and reduced-motion rules |
 | `site.js` | Sticky header, mobile menu, and the full-width feature slider |
 | `slides.js` | Canvas art for the feature slides (curiosity loop, voice and gestures, replies, prompt-injection guard) |
